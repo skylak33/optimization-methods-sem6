@@ -1,4 +1,4 @@
-// ДЗ 3
+// ДЗ 3-5
 package main
 
 import (
